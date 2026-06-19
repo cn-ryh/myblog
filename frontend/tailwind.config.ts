@@ -1,0 +1,13 @@
+export const PRIMARY = "#3b82f6";
+export const PRIMARY_DARK = "#2563eb";
+export const SUCCESS = "#22c55e";
+export const WARNING = "#f59e0b";
+export const DANGER = "#ef4444";
+export const BG = "#f8fafc";
+export const BG_CARD = "#ffffff";
+export const TEXT = "#1e293b";
+export const TEXT_SECONDARY = "#64748b";
+export const BORDER = "#e2e8f0";
+export const SIDEBAR = "#1e293b";
+export const SIDEBAR_TEXT = "#cbd5e1";
+export const SIDEBAR_ACTIVE = "#3b82f6";
