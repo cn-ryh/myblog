@@ -25,7 +25,7 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 
         <spring-boot.version>3.5.0</spring-boot.version>
-        <pf4j.version>3.12.0</pf4j.version>
+        <pf4j.version>3.14.1</pf4j.version>
         <jjwt.version>0.12.6</jjwt.version>
         <flyway.version>10.20.0</flyway.version>
     </properties>
